@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Poiret+One&family=Tektur:wght@400..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+.body__header{
+    background: url(images/Rectangle1.png);
+    font-family: "Poiret One", sans-serif;
+    padding: 10px;
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header__nav{
+    font-size: 40px;
+    padding: 10px;
+    color: black;
+}
+.body__main{
+    font-family: "Poiret One", sans-serif;
+}
+.main__zakaz{
+    background: url(images/Peterburg1.png);
+    height: max-content;
+    background-size: cover;
+   
+}
+.main__mivozim{
+    background: url(images/Peterburg2.jpg);
+    height: max-content;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+}
+.zvonite{
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(to right, #363A3F, #BCBCBC);
+    width: 360px;
+    height: 183px;
+    border-radius: 30px;
+    align-items: center;
+    padding-left: 30px;
+    padding-right: 30px;
+    margin: 0 auto;
+    margin-bottom: 150px;
+}
+.auto{
+    display: flex;
+    background: linear-gradient(to right, #363A3F, #BCBCBC);
+    width: 360px;
+    height: 214px;
+    border-radius: 30px;
+    align-items: center;
+    padding-left: 20px;
+    margin-top: 100px;
+    margin: 0 auto;
+    margin-bottom: 150px;
+}
+.H12{
+    transform: scaleX(-1);
+    background: linear-gradient(to left, #363A3F, #BCBCBC);
+    width: 416px;
+    height: 234px;
+    border-radius: 30px;
+    display: flex;
+    margin-top: 100px;
+    margin: 0 auto;
+}
+.mivozim{
+    background: linear-gradient(to right, #363A3F, #BCBCBC);
+    width: 520px;
+    height: 217px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding-left: 30px;
+}
+.Kronshtadt{
+    display: flex;
+    justify-content: start;
+    border-radius: 33px;
+    width: 430px;
+    height: 236px;
+    border: 3px solid black;
+}
+.Petergof{
+    display: flex;
+    justify-content: center;
+    border-radius: 32px;
+    width: 363px;
+    margin: 0 auto;
+    border: 3px solid black;
+}
+.Viborg{
+    display: flex;
+    border-radius: 32px;
+    width: 472px;
+    margin-right: 0 auto;
+    border: 3px solid black;
+    align-self: end;
+}
+.body__footer{
+    background-color: black;
+}
+.footer__text{
+    font-family: "Poiret One", sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+.nav__link{
+     text-decoration: none;
+     color: black;
+}
+.Krf{
+    border-radius: 30px;
+    width: 100%;
+}
+.petf{
+    border-radius: 30px;
+    width: 100%;
+}
+.vibf{
+    border-radius: 30px;
+    width: 100%;
+}
+.nav__link:hover {
+    transform: scale(1.2);
+
+}
+
+
+
+
+
+@media (max-width: 547px) { 
+    .mivozim {
+    width: 290px;} 
+}
+@media (max-width: 424px) { 
+   .zvonite {
+    width: 300px;} 
+}
+@media (max-width: 420px) { 
+  .H12 {
+    width: 300px;} 
+}
+@media (max-width: 373px) { 
+  .auto {
+    width: 300px;} 
+}
+@media (max-width: 432px) { 
+  .Kronshtadt {
+    width: 300px;} 
+}
+@media (max-width: 368px) { 
+  .Petergof {
+    width: 300px;} 
+}
+@media (max-width: 475px) { 
+  .Viborg {
+    width: 300px;} 
+}
